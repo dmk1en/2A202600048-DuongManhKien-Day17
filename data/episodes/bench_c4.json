@@ -1,0 +1,9 @@
+[
+  {
+    "task": "debug docker connection refused",
+    "trajectory": "thử localhost:5432 không được, thử 127.0.0.1 cũng không",
+    "outcome": "dùng tên service trong docker-compose thay vì localhost",
+    "reflection": "localhost không resolve đúng trong docker bridge network, phải dùng service name",
+    "timestamp": "2026-04-24T05:58:34.536239+00:00"
+  }
+]

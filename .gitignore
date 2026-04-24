@@ -1,0 +1,21 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Lab PDF (large binary)
+*.pdf
+
+# IDE
+.vscode/
+.idea/

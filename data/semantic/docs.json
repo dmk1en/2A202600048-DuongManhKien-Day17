@@ -1,0 +1,14 @@
+[
+  {
+    "id": 0,
+    "text": "Để reset password, vào Settings > Security > Change Password và nhập email đăng ký.",
+    "source": "faq",
+    "timestamp": "2026-04-24T05:58:36.047641+00:00"
+  },
+  {
+    "id": 1,
+    "text": "Tài khoản bị khóa sau 5 lần nhập sai password. Liên hệ support@example.com để mở khóa.",
+    "source": "faq",
+    "timestamp": "2026-04-24T05:58:36.345713+00:00"
+  }
+]

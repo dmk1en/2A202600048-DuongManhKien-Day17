@@ -1,0 +1,23 @@
+[
+  {
+    "task": "nấu phở bò",
+    "trajectory": "thêm nhiều hành, gừng nướng",
+    "outcome": "nước dùng trong và thơm hơn",
+    "reflection": "nướng gừng trước khi cho vào nồi giúp khử mùi và trong nước",
+    "timestamp": "2026-04-24T05:58:36.346335+00:00"
+  },
+  {
+    "task": "debug Python import error",
+    "trajectory": "xóa __pycache__",
+    "outcome": "import thành công",
+    "reflection": "cache cũ gây xung đột module",
+    "timestamp": "2026-04-24T05:58:36.346651+00:00"
+  },
+  {
+    "task": "đặt vé máy bay đi Đà Nẵng",
+    "trajectory": "tìm trên Traveloka",
+    "outcome": "mua vé giá tốt",
+    "reflection": "nên đặt trước 2 tuần để có giá rẻ",
+    "timestamp": "2026-04-24T05:58:36.346811+00:00"
+  }
+]
